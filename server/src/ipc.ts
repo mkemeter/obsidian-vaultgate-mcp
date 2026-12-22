@@ -46,8 +46,7 @@ type ControlCommand = z.infer<typeof controlCommandSchema>;
 
 /** The parsed, validated result of an incoming IPC message. */
 export type IpcMessage =
-  | { kind: "config"; patch: ConfigPatch }
-  | { kind: "control"; command: ControlCommand };
+  { kind: "config"; patch: ConfigPatch } | { kind: "control"; command: ControlCommand };
 
 /**
  * Parses and validates an incoming IPC message from the tray.
